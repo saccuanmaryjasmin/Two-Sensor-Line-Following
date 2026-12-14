@@ -79,3 +79,34 @@ void loop() {
 
   delay(200);
 }
+
+## 6. Wokwi Link
+
+[Click here to view the Wokwi Simulation](https://wokwi.com/projects/483296083680320513)
+
+## 7. Testing Results
+
+The project was tested using two photoresistor sensors and three LED indicators.
+
+- Both sensors detect the line: Forward LED turns ON.
+- Left sensor detects the line: Left LED turns ON.
+- Right sensor detects the line: Right LED turns ON.
+- Neither sensor detects the line: All LEDs remain OFF.
+
+## 8. Changes Made After Testing
+
+The sensor threshold was changed from 500 to 600 to adjust the sensitivity of the line detection system.
+
+The delay was set to 200 milliseconds to allow the Arduino to read the sensor values regularly.
+
+## 9. How the System Works
+
+The two photoresistor sensors detect changes in light levels and send analog readings to the Arduino Uno.
+
+The Arduino compares the sensor readings with the set threshold of 600. Based on the readings, it activates the appropriate LED to indicate the direction:
+
+- Left LED – indicates left.
+- Forward LED – indicates forward.
+- Right LED – indicates right.
+
+This project demonstrates the basic logic of a two-sensor line-following system.
