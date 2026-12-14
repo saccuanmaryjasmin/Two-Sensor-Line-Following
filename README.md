@@ -1,13 +1,15 @@
 # Two-Sensor-Line-Following
-# Two-Sensor Line-Following Logic
 
 ## 1. Project Title
+
 Two-Sensor Line-Following Logic using Arduino Uno.
 
 ## 2. Problem Being Solved
+
 This project uses two photoresistor sensors to detect a line and three LED indicators to show the robot's direction.
 
 ## 3. Components Used
+
 - Arduino Uno
 - 2 Photoresistor Sensors
 - 3 LEDs
@@ -16,6 +18,7 @@ This project uses two photoresistor sensors to detect a line and three LED indic
 - Breadboard
 
 ## 4. Pin Mapping
+
 | Component | Arduino Pin |
 |---|---|
 | Left Sensor AO | A0 |
@@ -28,8 +31,9 @@ This project uses two photoresistor sensors to detect a line and three LED indic
 | LED Cathodes | GND |
 
 ## 5. Arduino Code
+
 ```cpp
-// const int LEFT_SENSOR = A0;
+const int LEFT_SENSOR = A0;
 const int RIGHT_SENSOR = A1;
 
 const int LEFT_LED = 8;
@@ -79,6 +83,7 @@ void loop() {
 
   delay(200);
 }
+```
 
 ## 6. Wokwi Link
 
@@ -95,18 +100,19 @@ The project was tested using two photoresistor sensors and three LED indicators.
 
 ## 8. Changes Made After Testing
 
-The sensor threshold was changed from 500 to 600 to adjust the sensitivity of the line detection system.
+The dark threshold was set to 700 to adjust the sensitivity of the line detection system.
 
-The delay was set to 200 milliseconds to allow the Arduino to read the sensor values regularly.
+The delay was set to 200 milliseconds to control how frequently the Arduino reads the sensor values.
 
 ## 9. How the System Works
 
 The two photoresistor sensors detect changes in light levels and send analog readings to the Arduino Uno.
 
-The Arduino compares the sensor readings with the set threshold of 600. Based on the readings, it activates the appropriate LED to indicate the direction:
+The Arduino compares the readings with the dark threshold of 700. Based on the sensor readings, it activates the appropriate LED.
 
-- Left LED – indicates left.
-- Forward LED – indicates forward.
-- Right LED – indicates right.
+- Left LED: Indicates left direction.
+- Forward LED: Indicates forward direction.
+- Right LED: Indicates right direction.
+- No LED: Indicates search or stop.
 
 This project demonstrates the basic logic of a two-sensor line-following system.
